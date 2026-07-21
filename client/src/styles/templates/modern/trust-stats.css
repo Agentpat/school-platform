@@ -1,0 +1,50 @@
+.trust-stats {
+
+    padding: 80px 8%;
+    background: #f8fafc;
+
+}
+
+.trust-stats-container {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 24px;
+
+}
+
+.trust-stat-card {
+
+    background: #fff;
+
+    border-radius: 20px;
+
+    padding: 32px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.06);
+
+}
+
+.trust-stat-card h3 {
+
+    font-size: 3rem;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+
+}
+
+.trust-stat-card p {
+
+    font-size: 1rem;
+
+    color: #64748b;
+
+}
